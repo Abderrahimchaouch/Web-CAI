@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        footer {
+        background-color: #fcf8f4; /* Couleur de fond du footer */
+        color: #000000; /* Couleur du texte */
+        display: flex; /* Utilisez flexbox pour aligner les div horizontalement */
+        justify-content: space-between; /* Espace égal entre les div */
+        padding: 10px; /* Espacement interne du footer */
+    }
+    .Immoprime, .reseau, .localisation {
+        color: #000000;
+        flex: 1; /* Les div occupent des parts égales de l'espace disponible */
+        text-align: center; /* Alignement du contenu au centre */
+    }
+    
+    .Social,.brest{
+        text-align: left;
+     width: 200px;
+    margin:  auto;
+    }
+    span{
+        font-weight: 500;
+        margin-left: 3px;
+        padding-right: 20px;
+    }
+    .fa-brands{
+        margin: 2px;
+    }
+    </style>
+</head>
+<body>
+    <footer>
+        <div class="Immoprime">
+    <div class="logo">
+    
+    <h2>
+    <img src="../Img/logo.png" alt="Logo" style="height: 30px;width: 30px;">
+    ImmoPrime</h2>
+    
+    </div>
+    <div class="copyright">
+    &copy;copyright-ImmoPrime 2023
+    </div>
+        </div>
+        <div class="reseau">
+    <div class="Social">
+    <i class="fa-solid fa-square-phone"></i>  <span>Phone</span> <br>
+    +33 00 00 00 00
+    </div>
+    <div class="Social">
+    <i class="fa-solid fa-envelope"></i><span>Email</span>  <br>
+    Immoprime@gmail.com
+    </div>
+    <div class="Social">
+    <span>Social</span> <br>
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-youtube"></i>
+    <i class="fa-brands fa-facebook"></i>
+    </div>
+        </div>
+        <div class="localisation">
+    <div class="brest">
+    <p><h6>Brest</h6> 
+    123 st, Brest, 29200 <br>
+    France</p>
+    </div>
+    <div class="brest">
+    <p><h6>Rennes</h6> 
+    123 W 4 st, Rennes, 35000 <br>
+    France</p>
+    </div>
+        </div>
+    </footer>
+
+</body>
+</html>

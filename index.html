@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+
+<link rel="stylesheet" href="Styles/index.css">
+    <title>ImmoPrime</title>
+
+ 
+    <script>
+      // Utilisez la méthode fetch pour charger le contenu du fichier header.html
+      fetch("Src/navbar.html")
+          .then(response => response.text())
+          .then(data => {
+              // Insérez le contenu de header.html dans la div avec l'ID "headerContainer"
+              document.getElementById('headerContainer').innerHTML = data;
+          })
+          .catch(error => console.error('Erreur de chargement du fichier header.html:', error));
+    </script>
+ <script>
+  // Utilisez la méthode fetch pour charger le contenu du fichier header.html
+  fetch("Src/footer.html")
+      .then(response => response.text())
+      .then(data => {
+          // Insérez le contenu de header.html dans la div avec l'ID "headerContainer"
+          document.getElementById('footerContainer').innerHTML = data;
+      })
+      .catch(error => console.error('Erreur de chargement du fichier header.html:', error));
+    </script>
+</head>
+<body>
+  <!--  header       #################################                        -->
+<header id="headerContainer"></header>
+      <!-- ######################### Main       #################################                        -->
+<main>
+  <div class="frame-container">
+    <div class="image-container">
+      <!-- Image goes here -->
+      <img src="Img/immoprime.png" alt="immoprime">
+    </div>
+    <div class="text-container">
+      <div class="centretitreH1">
+      <!-- Title goes here -->
+      <h4 style="margin-left: 28px; text-decoration: underline;font-weight: bold;">     ImmoPrime</h4>
+      <h6><span style="margin-left: 20px;"> "Pour Trouver votre </span> <br>colocataire convenable"</h6></div>
+    </div>
+  </div>
+                    <!-- Slider Nos Services -->
+<div class="nos_services" >
+  <h3 class="center-title">Nos Services</h3>
+<div id="carouselControls" class="carousel slide" data-bs-ride="carousel" style="width: 800px;margin: auto;">
+ 
+ 
+  <div class="carousel-inner">
+    <div class="carousel-indicators" >
+      <button type="button" data-bs-target="#carouselDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-item  active">
+      <img src="Img/service1.jpg"  alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Img/service2.jpg"  alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="Img/service3.jpg"  alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"  data-bs-slide="prev" style="background-color: orange; height: 60px; width: 60px;position: relative;top: -220px; left: -80px;">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next" style="background-color: orange; height: 60px; width: 60px;position: relative;top: -280px; left: 820px;">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+</div>
+<div class="deuxDiv">
+<!-- temoignage-->
+<!-- Slider Témoignages -->
+<div class="temoignages">
+  <h3 class="center-title">Nos Témoignages</h3>
+  <div id="carouselTemoignages" class="carousel slide" data-bs-ride="carousel" style="margin: auto;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <video controls>
+          <source src="Img\temoignage.mp4" type="video/mp4">
+        
+        </video>
+        </div>
+      <div class="carousel-item">
+        <video controls>
+          <source src="Img\temoignage.mp4" type="video/mp4">
+        </video>
+       
+      </div>
+      <div class="carousel-item">
+        <video controls>
+          <source src="video_temoignage_3.mp4" type="video/mp4">
+          
+        </video>
+       
+      </div>
+    </div>
+    <div class="btncaro" >
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselTemoignages" data-bs-slide="prev" style="height: 40px;width: 40px;  position: relative; top: -160px; left: 10px;">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Précédent</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselTemoignages" data-bs-slide="next" style="  height: 40px;width: 40px; position: relative; top: -200px; left: 450px;">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Suivant</span>
+    </button>
+    <button type="button" class="btn" style=" position: relative; top: -80px; left: 200px;background-color: #fdad00; padding: 10px 20px; border: none;  border-radius: 5px;">Voir Plus   ></button>
+
+  </div>
+  </div>
+  
+
+</div>
+
+
+<!-- Offres de Collocations -->
+<div class="cadre">
+  <h3 class="titre" style="text-align: center; text-decoration: underline;margin-bottom: 20px;margin-top: 20px;font-weight: 500;">Annonces de Collocation</h3>
+  <div class="coin coin1">
+      <img class="personne" src="Img/Olivier.png" >
+      <span class="nom-personne"style="position: relative; top:90px ;left: -30px;"> Olivier</span>
+  </div>
+  <div class="coin coin2">
+      <img class="personne" src="Img/Antoine.png">
+      <span class="nom-personne"style="position: relative; top:100px ;left: -30px;">Antoine</span>
+  </div>
+  <div class="coin coin3">
+      <img class="personne" src="Img/Thomas.png" >
+      <span class="nom-personne" style="position: relative; top:90px ;left: -30px;">Thomas</span>
+  </div>
+  <div class="coin coin4" >
+    <span class="coin coin4" >
+      <span class="iconify" data-icon="fluent-mdl2:unknown-solid"  style="color: #fdad00;" data-inline="false" width="65" height="65">Kkkk</span>
+      
+    </span>
+  </div>
+  <button class="bouton" style=" position: relative; top: -130px; left: 10px;background-color: #fdad00; padding: 10px 20px; border: none;  border-radius: 5px;">Consulter</button>
+  <button class="bouton_consulter" style=" position: relative; top: -40px; left: 120px;">Voir Plus  ⇢</button>
+</div>
+
+
+</div>
+<div class="pub">
+  <div class="imagPub">
+    <img src="Img/pub.png" alt="" srcset="">
+  </div>
+</div>
+</main>
+          <!-- ######################### Footer       #################################                        -->
+<div class="footer" id="footerContainer"></div>
+
+</body>
+<script>
+  function ouvrirModal() {
+    document.getElementById('myModal').style.display = 'block';
+  }
+
+  function fermerModal() {
+    document.getElementById('myModal').style.display = 'none';
+  }
+</script>
+</html>
